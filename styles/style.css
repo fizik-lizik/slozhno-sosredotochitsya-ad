@@ -252,7 +252,7 @@
   }
 
   .header__description {
-    inline-size: 364px;
+    inline-size: 50%;
   }
 
   .content {
@@ -301,11 +301,7 @@
   }
 
   .gallery__item_street {
-    grid-column: 3;
-  }
-
-  .gallery__item_books {
-    grid-column: 2;
+    grid-column: span 2;
   }
 }
 
