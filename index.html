@@ -4,11 +4,22 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__rec" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,148 @@
           </li>
         </ul>
       </nav>
+      <h1 class="header__title">no focus</h1>
+      <p class="header__description title-decor">
+        Что делать, когда не можешь делать ничего<br />
+        Или почему нам так сложно сосредоточиться, особенно когда очень надо
+      </p>
     </header>
+    <main class="content">
+      <section class="content-section content-section_attention">
+        <h2 class="content-section__title">
+          Почему сосредоточиться так сложно
+        </h2>
+        <div class="content-section__cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Особенно сложно сосредоточиться, когда задач много и все они —
+              важные. Где же легендарная многозадачность, когда она так нужна
+              вам? А дело в том, что её просто не существует. Исследователи
+              <a class="text-link" href="https://dana.org/article/multicosts-of-multitasking/" target="_blank" rel="noopener noreferrer">выяснили</a>,
+              что мозгу тяжело концентрироваться даже на двух делах
+              одновременно. А когда в поле внимания попадает несколько важных
+              задач, организм пускает всю силу в работу над каждой из них.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Дофамин</h3>
+            <p class="card__text">
+              С гормоном «панацеи» — дофамином — всё понятно: учёные выяснили,
+              что чем больше стимула мы получаем, тем больше удовольствия он
+              принесёт. Но что с этим делать? Самое простое — отдохнуть и дать
+              мозгу переключиться.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section content-section_factors">
+        <h2 class="content-section__title">
+          Что снижает концентрацию внимания?
+        </h2>
+        <div class="content-section__cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Как концентрация, так и способность к переключению внимания
+              снижаются, когда человек работает во многозадачном режиме.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Еда</h3>
+            <p class="card__text">
+              Быстрая еда нарушает работу мозга и вызывает сонливость.
+              Перекусывайте полезными продуктами с высоким содержанием
+              магния и другими полезными веществами.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Гаджеты</h3>
+            <p class="card__text">
+              Использование гаджетов и соцсетей отвлекает внимание и мешает
+              сосредоточиться. Без них в комнате становится спокойнее.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section content-section_advices">
+        <h2 class="content-section__title">
+          Как концентрироваться лучше, чем золотая рыбка (то есть дольше трёх секунд)
+        </h2>
+        <div class="content-section__cards">
+          <article class="card">
+            <h3 class="card__title title-decor card__title_regular">
+              5 простых (на самом деле не очень) советов
+            </h3>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor card__title_regular">
+              Представьте небо и облака
+            </h3>
+            <p class="card__text">
+              Или листья в ручье. Тут дело в том, чтобы успокоиться и понять,
+              что у вас всё получится. А вот зачем это делать — неважно.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor card__title_regular">Включите музыку</h3>
+            <p class="card__text">
+              Но не любую и не любимую. Любимая музыка дофамин даст невыносимо
+              много. Приложение включит треки, которые вы слушаете в фоновом
+              режиме.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor card__title_regular">Прогуляйтесь</h3>
+            <p class="card__text">
+              Или даже пробегитесь. Лучше найти парк или лес: один-два часа
+              на свежем воздухе изменят всё.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor card__title_regular">Хорошо поспите</h3>
+            <p class="card__text">
+              Сон помогает нашему мозгу выводить не нужную ему информацию.
+              Старайтесь ложиться и просыпаться в одно время.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor card__title_regular">Читайте</h3>
+            <p class="card__text">
+              Настоящие бумажные книги. Они устраивают наш мозг гораздо лучше,
+              чем другие способы переключиться.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="gallery" aria-labelledby="gallery-title">
+        <h2 class="gallery__title title-decor" id="gallery-title">
+          А можно в картинках?
+        </h2>
+        <div class="gallery__list">
+          <picture class="gallery__item gallery__item_sunset">
+            <img src="./images/sunset.png" alt="Закат над горным озером" loading="lazy" />
+          </picture>
+          <picture class="gallery__item gallery__item_ice-cream">
+            <img src="./images/ice-cream.png" alt="Шарики мороженого с мультяшным декором" loading="lazy" />
+          </picture>
+          <picture class="gallery__item gallery__item_tape">
+            <img src="./images/tape.png" alt="Аудиокассета на фоне видеоинтерфейса" loading="lazy" />
+          </picture>
+          <picture class="gallery__item gallery__item_books">
+            <img src="./images/books.png" alt="Стопка книг с чашкой на верхней" loading="lazy" />
+          </picture>
+          <picture class="gallery__item gallery__item_street">
+            <img src="./images/street.png" alt="Японская улица в сумерках" loading="lazy" />
+          </picture>
+        </div>
+      </section>
+    </main>
+    <footer class="footer decorated-zone">
+      <p class="footer__title">focus</p>
+    </footer>
   </body>
 </html>
