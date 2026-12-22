@@ -1,0 +1,19 @@
+/*
+  Переменные для вашего проекта
+  и их переопределение под различные устройства
+*/
+
+:root {
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --text-color: #f1b2ce;
+  --heading-color: #000028;
+  --background-color: #000028;
+  --background-image: url("../images/cover-image-dark.png");
+  --decor-color: #ff0070;
+  --main-font: "IBM Plex mono", monospace;
+  --section-gap: 50px;
+  --content-gap: 20px;
+  --page-padding: 10px;
+  --heading-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
+}

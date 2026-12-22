@@ -1,0 +1,31 @@
+/*
+  Специально для тёмной темы при наличии класса,
+  здесь окажутся стили, которые нужно переопределить принудительно,
+  переключая тему
+*/
+
+:root.theme-dark {
+  --accent-color: #ff0070;
+  --title-color: #db00ff;
+  --text-color: #f1b2ce;
+  --heading-color: #000028;
+  --background-color: #000028;
+  --background-image: url("../images/cover-image-dark.png");
+  --decor-color: #ff0070;
+}
+
+.theme-dark .page {
+  background-image: var(--background-image);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --accent-color: #ff0070;
+    --title-color: #db00ff;
+    --text-color: #f1b2ce;
+    --heading-color: #000028;
+    --background-color: #000028;
+    --background-image: url("../images/cover-image-dark.png");
+    --decor-color: #ff0070;
+  }
+}
